@@ -6,6 +6,7 @@
 
 ## Install the Add-on
 
+1. Download the latest add-on: https://github.com/Ruvin/Thunderbird-addon-for-SuiteCRM-mail-archiving/releases
 1. Go to Thunderbird → Tools → Add-ons → Extensions
 1. Click the gear icon → “Install Add-on From File...”
 1. Select your .xpi file, Click "Add" all permissions and restart Thunderbird if prompted
