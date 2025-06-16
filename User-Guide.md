@@ -1,4 +1,4 @@
-# Welcome to the Thunderbird add-on for SuiteCRM mail archiving that supports v8 API User Guide Page!
+# Welcome to the Thunderbird add-on for SuiteCRM mail archiving that supports v8 API - User Guide Page!
 
 ## Install the Add-on
 
