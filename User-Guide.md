@@ -1,5 +1,9 @@
 # Welcome to the Thunderbird add-on for SuiteCRM mail archiving that supports v8 API - User Guide Page!
 
+## Supporting platforms
+- Thunderbird mail client v128 OR above
+- SuiteCRM v7.x (v7.12.12 Tested and confirmed)
+
 ## Install the Add-on
 
 1. Go to Thunderbird → Tools → Add-ons → Extensions
