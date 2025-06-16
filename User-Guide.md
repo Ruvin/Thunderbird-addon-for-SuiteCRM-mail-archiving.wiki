@@ -1,8 +1,21 @@
 # Welcome to the Thunderbird add-on for SuiteCRM mail archiving that supports v8 API User Guide Page!
 
-## Installation
+## Install the Add-on
 
-1. Download the latest add-on from released section: 
-1. in your Thunderbird go to "Add-ons and Themes" > Extensions > (click wheel icon) & select "Install Add-on From File"
-1. Click "Add" all permissions to complete the installation process
+1. Go to Thunderbird → Tools → Add-ons → Extensions
+1. Click the gear icon → “Install Add-on From File...”
+1. Select your .xpi file, Click "Add" all permissions and restart Thunderbird if prompted
+
+## Access the Plugin Settings and Enter credentials
+1. Go to Thunderbird → Add-ons → Thunderbird add-on for SuiteCRM mail archiving → Options or Preferences
+1. Enter the credentials
+   1. **SCRM URL:** enter SuiteCRM URL
+   1. **Username:** SuiteCRM username
+   1. **Password:** SuiteCRM password
+   1. **Client ID:** client-id that you should be created for v8 API authentication
+   1. **Client Secret:** client-id password that you should be created for v8 API authentication
+1. **Enable Modules:** enable SuiteCRM modules that you like to mail archive 
+1. **Close window after archived:** if you enabled this option, your add-on window will close once mails have been archived
+
+
 
