@@ -14,7 +14,7 @@
    1. **Password:** SuiteCRM password
    1. **Client ID:** client-id that you should be created for v8 API authentication (if you're a organization user contact your SuiteCRM Admin)
    1. **Client Secret:** client-id password that you should be created for v8 API authentication (if you're a organization user contact your SuiteCRM Admin)
-1. **Enable Modules:** enable SuiteCRM modules that you like to mail archive 
+1. **Enable Modules:** enable SuiteCRM modules that you would like for mail archive 
 1. **Close window after archived:** if you enabled this option, your add-on window will close once mails have been archived
 
 
