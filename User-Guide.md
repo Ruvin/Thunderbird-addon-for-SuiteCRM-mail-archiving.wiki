@@ -13,7 +13,7 @@
 ## Access the Plugin Settings and Enter credentials
 1. Go to Thunderbird → Add-ons → Thunderbird add-on for SuiteCRM mail archiving → Options or Preferences
 1. Enter the credentials
-   1. **SCRM URL:** enter SuiteCRM URL
+   1. **SCRM URL:** enter SuiteCRM URL eg: https://yourcrm.com, https://crm.yourdomain.com, https://yourdomain.com/crm etc.
    1. **Username:** SuiteCRM username
    1. **Password:** SuiteCRM password
    1. **Client ID:** client-id that you should be created for v8 API authentication (if you're a organization user contact your SuiteCRM Admin)
