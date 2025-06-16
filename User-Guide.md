@@ -17,5 +17,8 @@
 1. **Enable Modules:** enable SuiteCRM modules that you would like for mail archive 
 1. **Close window after archived:** if you enabled this option, your add-on window will close once mails have been archived
 
+Finally click "Save". you will be seen a 'Success' message if you enter the correct details 
+
+
 
 
